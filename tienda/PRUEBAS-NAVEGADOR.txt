@@ -1,0 +1,57 @@
+PASA · el desfile carga un video · desfile-pista-tecnica-16x9.mp4
+PASA · antes de iniciar, la línea de compra ya muestra un producto · Playera Legend
+PASA · el desfile se reproduce tras la interacción · 
+PASA · pase 1: con el selector abierto el video sigue en pausa 8 s · abierto en t=9.893, tras 8 s t=9.893
+PASA · pase 1: el selector conserva Legend · Playera Legend (línea: Playera Legend)
+PASA · pase 1: entra Legend a la bolsa · Playera Legend
+PASA · pase 1: con la bolsa abierta el desfile sigue en pausa · 
+PASA · pase 1: al cerrar la bolsa se reanuda desde el mismo instante · t=10.50
+PASA · pase 1: el foco vuelve a Elegir talla · Elegir talla
+PASA · pase 2: con el selector abierto el video sigue en pausa 8 s · abierto en t=19.896, tras 8 s t=19.896
+PASA · pase 2: el selector conserva Colmillos · Playera Colmillos (línea: Playera Colmillos)
+PASA · pase 2: entra Colmillos a la bolsa · Playera Legend | Playera Colmillos
+PASA · pase 2: con la bolsa abierta el desfile sigue en pausa · 
+PASA · pase 2: al cerrar la bolsa se reanuda desde el mismo instante · t=20.50
+PASA · pase 2: el foco vuelve a Elegir talla · Elegir talla
+PASA · pase 3: con el selector abierto el video sigue en pausa 8 s · abierto en t=29.899, tras 8 s t=29.899
+PASA · pase 3: el selector conserva Calavera y rosas · Playera Calavera y rosas (línea: Playera Calavera y rosas)
+PASA · pase 3: entra Calavera y rosas a la bolsa · Playera Legend | Playera Colmillos | Playera Calavera y rosas
+PASA · pase 3: con la bolsa abierta el desfile sigue en pausa · 
+PASA · pase 3: al cerrar la bolsa se reanuda desde el mismo instante · t=30.50
+PASA · pase 3: el foco vuelve a Elegir talla · Elegir talla
+PASA · pase 4: con el selector abierto el video sigue en pausa 8 s · abierto en t=39.897, tras 8 s t=39.897
+PASA · pase 4: el selector conserva Gato meditativo · Playera Gato meditativo (línea: Playera Gato meditativo)
+PASA · pase 4: entra Gato meditativo a la bolsa · Playera Legend | Playera Colmillos | Playera Calavera y rosas | Playera Gato meditativo
+PASA · pase 4: con la bolsa abierta el desfile sigue en pausa · 
+PASA · pase 4: al cerrar la bolsa se reanuda desde el mismo instante · t=0.49
+PASA · pase 4: el foco vuelve a Elegir talla · Elegir talla
+PASA · si el cliente pausó, cerrar el selector respeta la pausa · 
+PASA · el bucle vuelve del cuarto pase al primero · Playera Legend
+PASA · Siguiente salta al pase 2 · 
+PASA · Anterior desde el pase 1 va al pase 4 · 
+PASA · al ocultar la pestaña se pausa · 
+PASA · la ficha no preselecciona talla · 
+PASA · cambiar a un color sin la M avisa y pide otra talla · La M se agotó en negro deslavado. Elige otra talla o cambia de color.
+PASA · la URL cambia por color · http://localhost:3100/producto/legend-playera?color=negro-deslavado
+PASA · la M agotada no se puede elegir · 
+PASA · en móvil aparece la barra inferior cuando el botón sale por arriba · 
+PASA · solo hay un botón fijo · 1
+PASA · una doble pulsación agrega una sola pieza · [{"sku":"SS-P01-NDL-L","cantidad":1}]
+PASA · se puede subir la cantidad · 
+PASA · dos playeras suman $1,598 en la bolsa · 
+PASA · quitar deja la bolsa vacía · 
+PASA · recuperar devuelve la pieza · 
+PASA · la bolsa se conserva al recargar · 
+PASA · zona extendida bloquea el pago · 
+PASA · cupón de 10 % sobre la hoodie deja $1,259.10 · ResumenHoodie Legend · Negro · M × 1$1,399Prendas$1,399Cupón PRUEBA10−$139.90Envío estándarIncluidoTotal, IVA incluido$1,259.10
+PASA · los errores aparecen junto a cada campo · 7 errores
+PASA · el pago de prueba termina sin cobrar y lo dice · Pedido de prueba listoTu pedido de prueba quedó listo, pero el pago con Stripe aún no está conectado. No se cobró nada.C
+PASA · el primer Tab llega a Saltar al contenido · 
+PASA · el logo enlaza a inicio con nombre accesible · Soul Shot Clothing Co. · Inicio
+PASA · el acordeón abre con Enter y sincroniza aria-expanded · 
+PASA · el acordeón cierra con espacio · 
+PASA · con movimiento reducido el desfile no arranca solo · 
+PASA · controles del desfile de al menos 44 × 44 px · 
+PASA · el enlace del logo tiene fondo blanco puro · rgb(255, 255, 255)
+
+55 de 55 pasan

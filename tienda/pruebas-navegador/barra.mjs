@@ -1,0 +1,10 @@
+import puppeteer from "puppeteer-core";
+const b = await puppeteer.launch({ executablePath: "/tmp/chromium", headless: true, args: ["--no-sandbox"] });
+const p = await b.newPage();
+await p.setViewport({ width: 390, height: 600, isMobile: true, hasTouch: true });
+await p.goto("http://localhost:3100/producto/legend-playera", { waitUntil: "networkidle0" });
+console.log(await p.evaluate(() => ({ alto: document.documentElement.scrollHeight, vista: innerHeight, top: document.querySelector(".comprar").getBoundingClientRect().top })));
+await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+await new Promise((r) => setTimeout(r, 800));
+console.log(await p.evaluate(() => ({ y: scrollY, top: document.querySelector(".comprar").getBoundingClientRect().top, vis: document.querySelector(".barra-fija").dataset.visible })));
+await b.close();
